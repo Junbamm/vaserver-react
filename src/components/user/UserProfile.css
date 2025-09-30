@@ -1,0 +1,133 @@
+.user-profile {
+  color: #ffffff;
+  padding: 24px;
+  max-width: 600px;
+}
+
+/* 프로필 헤더 */
+.profile-header {
+  margin-bottom: 32px;
+}
+
+.profile-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.profile-header p {
+  margin: 0;
+  color: #cccccc;
+  font-size: 14px;
+}
+
+/* 탭 메뉴 */
+.tab-menu {
+  display: flex;
+  border-bottom: 1px solid #404040;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 16px;
+  background: none;
+  border: none;
+  color: #cccccc;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  max-width: 200px;
+}
+
+.tab-btn:hover {
+  color: #ffffff;
+  background-color: #333333;
+}
+
+.tab-btn.active {
+  color: #4a9eff;
+  border-bottom: 2px solid #4a9eff;
+  background-color: #333333;
+}
+
+/* 메시지 */
+.error-message {
+  background-color: #ff4444;
+  color: #ffffff;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.success-message {
+  background-color: #44ff44;
+  color: #000000;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* 폼 스타일 */
+.profile-form,
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  background-color: #333333;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4a9eff;
+  box-shadow: 0 0 0 2px rgba(74, 158, 255, 0.2);
+}
+
+/* 폼 액션 버튼 */
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 24px;
+}
+
+.form-actions button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  background-color: #4a9eff;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.form-actions button:hover:not(:disabled) {
+  background-color: #3a8eef;
+}
+
+.form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

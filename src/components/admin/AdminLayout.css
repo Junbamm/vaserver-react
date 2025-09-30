@@ -1,0 +1,39 @@
+.admin-layout {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #1e1e1e;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 메인 콘텐츠 */
+.admin-content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* 오른쪽 메인 영역 */
+.admin-main {
+  flex: 1;
+  background: #1e1e1e;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .admin-content {
+    flex-direction: column;
+  }
+  
+  .admin-main {
+    padding: 15px;
+  }
+}

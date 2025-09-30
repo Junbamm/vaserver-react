@@ -1,0 +1,250 @@
+/* 헤더 */
+.header {
+  background: #2d2d2d;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid #404040;
+  flex-shrink: 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-arrow {
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-arrow:hover {
+  color: #4285f4;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: normal;
+  margin: 0;
+  color: white;
+}
+
+/* 헤더 오른쪽 */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* 헤더 센터 (CCTV 개수) */
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cctv-label {
+  color: #cccccc;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.count-badges {
+  display: flex;
+  gap: 4px;
+}
+
+.badge {
+  background: #404040;
+  color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  min-width: 24px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.badge:hover {
+  background: #555555;
+}
+
+.badge.active {
+  background: #007acc;
+  color: #ffffff;
+}
+
+.badge.active:hover {
+  background: #0066aa;
+}
+
+/* 메뉴 버튼 */
+.menu-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+.menu-btn:hover {
+  background: #404040;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #2d2d2d;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 100;
+  min-width: 120px;
+  margin-top: 2px;
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 12px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.menu-item:hover {
+  background: #404040;
+}
+
+/* 사용자 메뉴 */
+.user-menu {
+  position: relative;
+}
+
+.user-btn {
+  background: #333333;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+  width: 120px; /* 고정 너비로 변경 */
+  height: 36px; /* 고정 높이 추가 */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-btn:hover {
+  background: #444444;
+}
+
+/* 관리자 메뉴 */
+.admin-menu {
+  position: relative;
+}
+
+.menu-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 18px; /* 점 세개가 잘 보이도록 크기 조정 */
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+  width: 120px; /* 고정 너비로 변경 */
+  height: 36px; /* 고정 높이 추가 */
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-btn:hover {
+  background: #357abd;
+}
+
+/* 드롭다운 메뉴 공통 스타일 */
+.user-dropdown,
+.menu-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #2a2a2a;
+  border: 1px solid #404040;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  min-width: 150px;
+  margin-top: 4px;
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+  background: #333333;
+}
+
+.menu-item:first-child {
+  border-radius: 6px 6px 0 0;
+}
+
+.menu-item:last-child {
+  border-radius: 0 0 6px 6px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .header-right {
+    gap: 8px;
+  }
+  
+  .user-btn,
+  .menu-btn {
+    padding: 6px 8px;
+    width: 100px; /* 모바일에서는 더 작게 */
+    height: 32px; /* 모바일에서 높이도 조정 */
+    font-size: 12px;
+  }
+  
+  .menu-btn {
+    font-size: 16px; /* 점 세개는 조금 더 크게 */
+  }
+  
+  .header-center {
+    display: none; /* 모바일에서는 CCTV 송출 수 숨김 */
+  }
+}
